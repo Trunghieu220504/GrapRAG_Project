@@ -1,0 +1,44 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.coverage
+.coverage.*
+htmlcov/
+/build/
+/dist/
+
+# Frontend
+node_modules/
+/frontend/dist/
+*.tsbuildinfo
+
+# Local data, model weights and portable runtimes
+/data/
+/tools/
+
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+/.aws/
+/.codex/
+/.agents/
+/.vscode/settings.json
+.DS_Store
+Thumbs.db
+
+# Logs and test outputs
+*.log
+test-results/
+playwright-report/
+/test-tmp/
+/github-local-backup/
+
+# Existing local workspace artifacts
+/GrapRAG_Project/
+/image/
+/image.png
+/image copy.png
